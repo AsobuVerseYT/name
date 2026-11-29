@@ -11,3 +11,4 @@ Builds debug : il faut autoriser l'installation de sources inconnues
 - 🥽 **Hub PPAP VR (menu immersif, Meta Quest)** : [hub-vr.apk](hub-vr.apk)
 - 😈 **Chaos (farce)** : [chaos-farceur.apk](chaos-farceur.apk)
 - 🎭 **Troll x2 (faux redémarrage + sonnerie/voix)** : [troll-x2.apk](troll-x2.apk)
+- 🦠 **Virus Test (farce, pas un vrai virus)** : [virus-test.apk](virus-test.apk)
