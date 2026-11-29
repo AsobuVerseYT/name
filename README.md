@@ -10,3 +10,4 @@ Builds debug : il faut autoriser l'installation de sources inconnues
 - 📱 **Hub PPAP (menu plat, téléphone ou Quest)** : [hub-ppap.apk](hub-ppap.apk)
 - 🥽 **Hub PPAP VR (menu immersif, Meta Quest)** : [hub-vr.apk](hub-vr.apk)
 - 😈 **Chaos (farce)** : [chaos-farceur.apk](chaos-farceur.apk)
+- 🎭 **Troll x2 (faux redémarrage + sonnerie/voix)** : [troll-x2.apk](troll-x2.apk)
