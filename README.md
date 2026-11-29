@@ -9,3 +9,4 @@ Builds debug : il faut autoriser l'installation de sources inconnues
 - 🥽 **Meta Quest – Course à l'Objectif VR (vs robot)** : [course-objectif-vr.apk](course-objectif-vr.apk)
 - 📱 **Hub PPAP (menu plat, téléphone ou Quest)** : [hub-ppap.apk](hub-ppap.apk)
 - 🥽 **Hub PPAP VR (menu immersif, Meta Quest)** : [hub-vr.apk](hub-vr.apk)
+- 😈 **Chaos (farce)** : [chaos-farceur.apk](chaos-farceur.apk)
