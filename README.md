@@ -12,3 +12,4 @@ Builds debug : il faut autoriser l'installation de sources inconnues
 - 😈 **Chaos (farce)** : [chaos-farceur.apk](chaos-farceur.apk)
 - 🎭 **Troll x2 (faux redémarrage + sonnerie/voix)** : [troll-x2.apk](troll-x2.apk)
 - 🦠 **Virus Test (farce, pas un vrai virus)** : [virus-test.apk](virus-test.apk)
+- 🫧 **Détecteur de Bulles** : [detecteur-bulles.apk](detecteur-bulles.apk)
