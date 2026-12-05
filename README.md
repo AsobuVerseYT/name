@@ -1,16 +1,28 @@
-# Réveil de l'enfer – APK
+# Boîte à Outils Dev PRO
 
-Téléchargement direct (ouvrir le fichier sur GitHub, puis « Download raw file ») :
+Appli Android qui s'appuie sur **Shizuku** (débogage sans fil, sans ordinateur) pour faire,
+avec une confirmation à chaque action, des choses normalement réservées à adb branché à un PC :
 
-- 📱 **Téléphone Android** : [reveil-enfer.apk](reveil-enfer.apk)
+- **Gestionnaire d'applis avancé** : geler/dégeler, forcer l'arrêt, effacer les données,
+  désinstaller, accorder/retirer une permission, actions en masse sur plusieurs applis.
+- **Réglages système cachés** : animations, densité d'affichage, résolution d'écran, mode avion,
+  mode sombre forcé, taux de rafraîchissement, afficher les touches, position du curseur,
+  % de batterie dans la barre d'état, nom Bluetooth, mode immersif, capture d'écran réelle.
+- **Tableau de bord système** en lecture seule (mémoire, batterie, temps de fonctionnement).
 
-Builds debug : il faut autoriser l'installation de sources inconnues
-- 🥽 **Meta Quest – Le Manoir Silencieux (jeu VR)** : [manoir-silencieux-vr.apk](manoir-silencieux-vr.apk)
-- 🥽 **Meta Quest – Course à l'Objectif VR (vs robot)** : [course-objectif-vr.apk](course-objectif-vr.apk)
-- 📱 **Hub PPAP (menu plat, téléphone ou Quest)** : [hub-ppap.apk](hub-ppap.apk)
-- 🥽 **Hub PPAP VR (menu immersif, Meta Quest)** : [hub-vr.apk](hub-vr.apk)
-- 😈 **Chaos (farce)** : [chaos-farceur.apk](chaos-farceur.apk)
-- 🎭 **Troll x2 (faux redémarrage + sonnerie/voix)** : [troll-x2.apk](troll-x2.apk)
-- 🦠 **Virus Test (farce, pas un vrai virus)** : [virus-test.apk](virus-test.apk)
-- 🫧 **Détecteur de Bulles** : [detecteur-bulles.apk](detecteur-bulles.apk)
-- 🛠️ **Boîte à Outils Dev (Shizuku)** : [devtools-shizuku.apk](devtools-shizuku.apk)
+Des applis système protégées (`android`, `com.android.systemui`, le lanceur d'accueil actuel,
+cette appli elle-même…) ne peuvent pas être gelées, désinstallées ou vidées, pour éviter de
+rendre le téléphone inutilisable. Aucune action silencieuse : chaque opération sensible demande
+une confirmation dans l'appli.
+
+Téléchargement : [`devtools-shizuku.apk`](devtools-shizuku.apk)
+
+## Avant d'installer
+
+1. Réglages → À propos du téléphone → tape 7× sur « Numéro de build » (active les options développeur)
+2. Options pour les développeurs → active **Débogage sans fil** → **Jumeler l'appareil avec un code**
+3. Installe **Shizuku** (F-Droid ou Play Store)
+4. Dans Shizuku, choisis « Démarrer via le débogage sans fil » et entre le code
+5. Ouvre cette appli et autorise-la quand elle le demande
+
+Build debug : autorise l'installation de sources inconnues.
