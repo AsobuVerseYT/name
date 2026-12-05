@@ -17,6 +17,12 @@ une confirmation dans l'appli.
 
 Téléchargement : [`devtools-shizuku.apk`](devtools-shizuku.apk)
 
+---
+
+## Simulation de Virus (Blague)
+
+Fausse attaque informatique inoffensive, pour rire (canards, grille-pain, frigo...). Bandeau "SIMULATION" permanent, bouton TOUT ARRÊTER toujours visible : [`virus-blague.apk`](virus-blague.apk)
+
 ## Avant d'installer
 
 1. Réglages → À propos du téléphone → tape 7× sur « Numéro de build » (active les options développeur)
