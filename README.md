@@ -35,3 +35,4 @@ Build debug : autorise l'installation de sources inconnues.
 - 🧰 **Boîte à Outils (calc/notes/minuteur/chrono/convertisseur)** : [boite-a-outils.apk](boite-a-outils.apk)
 - 🧰📢 **Boîte à Outils (avec pubs)** : [boite-a-outils-avec-pubs.apk](boite-a-outils-avec-pubs.apk)
 - 🎰 **Machine à Pièces (jeu, +1 pièce par pub)** : [machine-a-pieces.apk](machine-a-pieces.apk)
+- 🦍 **Tag des Singes VR (façon Gorilla Tag)** : [tag-des-singes-vr.apk](tag-des-singes-vr.apk)
