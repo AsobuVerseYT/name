@@ -32,3 +32,4 @@ Fausse attaque informatique inoffensive, pour rire (canards, grille-pain, frigo.
 5. Ouvre cette appli et autorise-la quand elle le demande
 
 Build debug : autorise l'installation de sources inconnues.
+- 🧰 **Boîte à Outils (calc/notes/minuteur/chrono/convertisseur)** : [boite-a-outils.apk](boite-a-outils.apk)
