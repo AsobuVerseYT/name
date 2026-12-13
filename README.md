@@ -39,3 +39,4 @@ Build debug : autorise l'installation de sources inconnues.
 - 😈 **Petite Blague (écrit dans Notes)** : [petite-blague-notes.apk](petite-blague-notes.apk)
 - [Assistant Téléphone](apk/assistant-telephone.apk) — 15 outils utiles hors-ligne
 - [Nettoyeur d'applis](apk/nettoyeur-applis.apk) — supprime les applis inutilisées, bouton retour via Play Store
+- [Commande](apk/commande.apk) — assistant à commandes vocales/texte (réglages, applis, volume, torche…)
