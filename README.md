@@ -41,3 +41,4 @@ Build debug : autorise l'installation de sources inconnues.
 - [Nettoyeur d'applis](apk/nettoyeur-applis.apk) — supprime les applis inutilisées, bouton retour via Play Store
 - [Commande](apk/commande.apk) — assistant à commandes vocales/texte (réglages, applis, volume, torche…)
 - [Vélo Connecté](apk/velo-connecte.apk) — vitesse/cadence/puissance/cardio via Bluetooth, historique de séances
+- [Piano Rush](apk/piano-rush.apk) — rythme façon piano tiles, 4 modes + import de ton propre .mid
