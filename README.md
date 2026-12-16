@@ -42,3 +42,4 @@ Build debug : autorise l'installation de sources inconnues.
 - [Commande](apk/commande.apk) — assistant à commandes vocales/texte (réglages, applis, volume, torche…)
 - [Vélo Connecté](apk/velo-connecte.apk) — vitesse/cadence/puissance/cardio via Bluetooth, historique de séances
 - [Piano Rush](apk/piano-rush.apk) — rythme façon piano tiles, 4 modes + import de ton propre .mid
+- [Vélo Roblox](velo-roblox.apk) — pédale pour avancer dans Roblox (joystick tenu virtuellement, calibration manuelle)
