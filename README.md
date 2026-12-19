@@ -43,3 +43,4 @@ Build debug : autorise l'installation de sources inconnues.
 - [Vélo Connecté](apk/velo-connecte.apk) — vitesse/cadence/puissance/cardio via Bluetooth, historique de séances
 - [Piano Rush](apk/piano-rush.apk) — rythme façon piano tiles, 4 modes + import de ton propre .mid
 - [Vélo Roblox](velo-roblox.apk) — pédale pour avancer dans Roblox (joystick tenu virtuellement, calibration manuelle)
+- [Piano Roblox](piano-roblox.apk) — joue automatiquement sur le piano de Roblox (import MIDI, texte dessiné, mode clavier)
