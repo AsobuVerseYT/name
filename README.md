@@ -44,3 +44,4 @@ Build debug : autorise l'installation de sources inconnues.
 - [Piano Rush](apk/piano-rush.apk) — rythme façon piano tiles, 4 modes + import de ton propre .mid
 - [Vélo Roblox](velo-roblox.apk) — pédale pour avancer dans Roblox (joystick tenu virtuellement, calibration manuelle)
 - [Piano Roblox](piano-roblox.apk) — joue automatiquement sur le piano de Roblox (import MIDI, texte dessiné, mode clavier)
+- [Cube Monde VR](cubemonde-vr.apk) — construction/minage/craft en VR (Quest), multijoueur par code de partie via un serveur relais à héberger soi-même
