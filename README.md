@@ -45,3 +45,4 @@ Build debug : autorise l'installation de sources inconnues.
 - [Vélo Roblox](velo-roblox.apk) — pédale pour avancer dans Roblox (joystick tenu virtuellement, calibration manuelle)
 - [Piano Roblox](piano-roblox.apk) — joue automatiquement sur le piano de Roblox (import MIDI, texte dessiné, mode clavier)
 - [Cube Monde VR](cubemonde-vr.apk) — construction/minage/craft en VR (Quest), multijoueur par code de partie via un serveur relais à héberger soi-même
+- [Serveur relais Cube Monde VR](cubemonde-vr-server.js) ([instructions d'installation](cubemonde-vr-server-README.md)) — script Node.js à héberger toi-même sur un VPS pour le multijoueur
